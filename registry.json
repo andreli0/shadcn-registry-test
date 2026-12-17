@@ -248,9 +248,9 @@
       ],
       "files": [
         {
-          "path": "registry/base-ui/components/item.tsx",
+          "path": "registry/base-ui/components/calendar.tsx",
           "type": "registry:ui",
-          "target": "@ui/item.tsx"
+          "target": "@ui/calendar.tsx"
         }
       ]
     }
