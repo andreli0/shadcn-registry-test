@@ -208,10 +208,7 @@
       "type": "registry:ui",
       "title": "Separator",
       "description": "Separator component",
-      "dependencies": [
-        "@base-ui/react",
-        "class-variance-authority"
-      ],
+      "dependencies": ["@base-ui/react", "class-variance-authority"],
       "registryDependencies": ["andreli0/shadcn-registry-test/base-ui"],
       "files": [
         {
@@ -230,6 +227,24 @@
       "registryDependencies": [
         "andreli0/shadcn-registry-test/base-ui",
         "andreli0/shadcn-registry-test/separator"
+      ],
+      "files": [
+        {
+          "path": "registry/base-ui/components/item.tsx",
+          "type": "registry:ui",
+          "target": "@ui/item.tsx"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "Calendar component",
+      "dependencies": ["@base-ui/react", "react-day-picker", "date-fns"],
+      "registryDependencies": [
+        "andreli0/shadcn-registry-test/base-ui",
+        "andreli0/shadcn-registry-test/button"
       ],
       "files": [
         {
