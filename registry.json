@@ -123,7 +123,7 @@
       "type": "registry:ui",
       "title": "Select",
       "description": "Select accesible y posicionable con las primitivas de Base UI.",
-      "dependencies": ["@base-ui/react"],
+      "dependencies": ["@base-ui/react", "lucide-react", "cn"],
       "registryDependencies": ["andreli0/shadcn-registry-test/base-ui"],
       "files": [
         {
@@ -251,6 +251,79 @@
           "path": "registry/base-ui/components/calendar.tsx",
           "type": "registry:ui",
           "target": "@ui/calendar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "title": "Progress",
+      "description": "Barra de progreso accesible con etiqueta y valor opcionales.",
+      "dependencies": ["@base-ui/react", "cn"],
+      "registryDependencies": ["andreli0/shadcn-registry-test/base-ui"],
+      "files": [
+        {
+          "path": "registry/base-ui/components/progress.tsx",
+          "type": "registry:ui",
+          "target": "@ui/progress.tsx"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Pestañas accesibles, horizontales o verticales, con variantes de estilo.",
+      "dependencies": ["@base-ui/react", "class-variance-authority", "cn"],
+      "registryDependencies": ["andreli0/shadcn-registry-test/base-ui"],
+      "files": [
+        {
+          "path": "registry/base-ui/components/tabs.tsx",
+          "type": "registry:ui",
+          "target": "@ui/tabs.tsx"
+        },
+        {
+          "path": "registry/base-ui/components/tabs-list-variants.ts",
+          "type": "registry:ui",
+          "target": "@ui/tabs-list-variants.ts"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "Toggle",
+      "description": "Botón de dos estados con variantes y tamaños.",
+      "dependencies": ["@base-ui/react", "class-variance-authority", "cn"],
+      "registryDependencies": ["andreli0/shadcn-registry-test/base-ui"],
+      "files": [
+        {
+          "path": "registry/base-ui/components/toggle.tsx",
+          "type": "registry:ui",
+          "target": "@ui/toggle.tsx"
+        },
+        {
+          "path": "registry/base-ui/components/toggle-variants.ts",
+          "type": "registry:ui",
+          "target": "@ui/toggle-variants.ts"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": "Toggle Group",
+      "description": "Grupo de toggles con selección simple o múltiple.",
+      "dependencies": ["@base-ui/react", "class-variance-authority", "cn"],
+      "registryDependencies": [
+        "andreli0/shadcn-registry-test/base-ui",
+        "andreli0/shadcn-registry-test/toggle"
+      ],
+      "files": [
+        {
+          "path": "registry/base-ui/components/toggle-group.tsx",
+          "type": "registry:ui",
+          "target": "@ui/toggle-group.tsx"
         }
       ]
     }
